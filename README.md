@@ -108,6 +108,7 @@ Documenting my DSA learning journey, one problem at a time.
 | ------- |
 | [0002-add-two-numbers](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0002-add-two-numbers) |
 | [0029-divide-two-integers](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0029-divide-two-integers) |
+| [0070-climbing-stairs](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0231-power-of-two) |
 | [0365-water-and-jug-problem](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0365-water-and-jug-problem) |
 | [1352-product-of-the-last-k-numbers](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/1352-product-of-the-last-k-numbers) |
@@ -208,6 +209,7 @@ Documenting my DSA learning journey, one problem at a time.
 | ------- |
 | [0042-trapping-rain-water](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0042-trapping-rain-water) |
 | [0055-jump-game](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0055-jump-game) |
+| [0070-climbing-stairs](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0070-climbing-stairs) |
 | [0118-pascals-triangle](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0118-pascals-triangle) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0542-01-matrix](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0542-01-matrix) |
@@ -531,4 +533,8 @@ Documenting my DSA learning journey, one problem at a time.
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/3411-maximum-subarray-with-equal-products) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/adarshx64-netizen/DSA-Learning/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
